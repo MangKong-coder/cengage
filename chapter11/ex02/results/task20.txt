@@ -4,46 +4,45 @@ Check: 1
 Test: Add an id attribute with a value of content to the starting main tag on every HTML file within the rescue folder
 Reason: AttributeError occurred: 'NoneType' object has no attribute 'get'
 Error : AttributeError - 'NoneType' object has no attribute 'get'
-Timestamp: 2026-03-18 19:24:42.444054
+Timestamp: 2026-03-18 19:31:58.608039
 
-Status: FAILED!
+Status: PASSED!
 Check: 2
 Test: Add an id attribute with a value of content to the starting main tag on every HTML file within the rescue folder
-Reason: AttributeError occurred: 'NoneType' object has no attribute 'get'
-Error : AttributeError - 'NoneType' object has no attribute 'get'
-Timestamp: 2026-03-18 19:24:42.444610
+Reason: None
+Timestamp: 2026-03-18 19:31:58.608989
 
 Status: FAILED!
 Check: 3
 Test: Add an id attribute with a value of content to the starting main tag on every HTML file within the rescue folder
-Reason: FileNotFoundError occurred: [Errno 2] No such file or directory: './rescue/contact.html'
-Error : FileNotFoundError - [Errno 2] No such file or directory: './rescue/contact.html'
-Timestamp: 2026-03-18 19:24:42.444812
+Reason: AttributeError occurred: 'NoneType' object has no attribute 'get'
+Error : AttributeError - 'NoneType' object has no attribute 'get'
+Timestamp: 2026-03-18 19:31:58.609517
 
 Status: FAILED!
 Check: 4
 Test: Add an id attribute with a value of content to the starting main tag on every HTML file within the rescue folder
-Reason: FileNotFoundError occurred: [Errno 2] No such file or directory: './rescue/faqs.html'
-Error : FileNotFoundError - [Errno 2] No such file or directory: './rescue/faqs.html'
-Timestamp: 2026-03-18 19:24:42.444953
+Reason: AttributeError occurred: 'NoneType' object has no attribute 'get'
+Error : AttributeError - 'NoneType' object has no attribute 'get'
+Timestamp: 2026-03-18 19:31:58.610134
 
 Status: FAILED!
 Check: 5
 Test: Add an id attribute with a value of content to the starting main tag on every HTML file within the rescue folder
 Reason: AttributeError occurred: 'NoneType' object has no attribute 'get'
 Error : AttributeError - 'NoneType' object has no attribute 'get'
-Timestamp: 2026-03-18 19:24:42.445281
+Timestamp: 2026-03-18 19:31:58.610727
 
 Status: FAILED!
 Check: 6
 Test: Add an id attribute with a value of content to the starting main tag on every HTML file within the rescue folder
 Reason: FileNotFoundError occurred: [Errno 2] No such file or directory: './rescue/template.html'
 Error : FileNotFoundError - [Errno 2] No such file or directory: './rescue/template.html'
-Timestamp: 2026-03-18 19:24:42.445592
+Timestamp: 2026-03-18 19:31:58.610882
 
 Status: FAILED!
 Check: 7
 Test: Add an id attribute with a value of content to the starting main tag on every HTML file within the rescue folder
-Reason: FileNotFoundError occurred: [Errno 2] No such file or directory: './rescue/gallery.html'
-Error : FileNotFoundError - [Errno 2] No such file or directory: './rescue/gallery.html'
-Timestamp: 2026-03-18 19:24:42.445730
+Reason: AttributeError occurred: 'NoneType' object has no attribute 'get'
+Error : AttributeError - 'NoneType' object has no attribute 'get'
+Timestamp: 2026-03-18 19:31:58.611395
