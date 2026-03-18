@@ -1,21 +1,19 @@
 
-Status: FAILED!
+Status: PASSED!
 Check: 1
 Test: Wrap the two paragraph elements within a div element that specifies a class attribute value of 'copyright'. Indent the two paragraph elements within the div.
-Reason: Assertion failed: Expected 2 paragraph elements within the div. Found 0
-Error : AssertionError - Expected 2 paragraph elements within the div. Found 0
-Timestamp: 2026-03-18 19:35:53.228603
+Reason: None
+Timestamp: 2026-03-18 19:40:49.220263
 
-Status: FAILED!
+Status: PASSED!
 Check: 2
 Test: First paragraph contains the text: "© Copyright 2021. All Rights Reserved."
-Reason: Assertion failed: Expected 2 paragraph elements within the div. Found 0
-Error : AssertionError - Expected 2 paragraph elements within the div. Found 0
-Timestamp: 2026-03-18 19:35:53.229533
+Reason: None
+Timestamp: 2026-03-18 19:40:49.221828
 
 Status: FAILED!
 Check: 3
 Test: Second paragraph contains the text: "contact@wildrescues.net" within an anchor element
-Reason: Assertion failed: Expected 2 paragraph elements within the div. Found 0
-Error : AssertionError - Expected 2 paragraph elements within the div. Found 0
-Timestamp: 2026-03-18 19:35:53.230178
+Reason: Assertion failed: Anchor element href attribute value is not 'mailto:contact@wildrescues.net'
+Error : AssertionError - Anchor element href attribute value is not 'mailto:contact@wildrescues.net'
+Timestamp: 2026-03-18 19:40:49.223128
