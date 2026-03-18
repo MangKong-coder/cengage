@@ -3,9 +3,9 @@ Status: FAILED!
 Check: 1
 Test: Change the title element text to: Wildlife Rescue | Wild Rescues
 Reason: Assertion failed: Title element text is not 'Wildlife Rescue | Wild Rescues'. It is: 
-            Wildlife Rescue | Wild Rescues.
+            Wildlife Rescue | Wild Rescues
         
 Error : AssertionError - Title element text is not 'Wildlife Rescue | Wild Rescues'. It is: 
-            Wildlife Rescue | Wild Rescues.
+            Wildlife Rescue | Wild Rescues
         
-Timestamp: 2026-03-18 19:19:12.022122
+Timestamp: 2026-03-18 19:20:13.339527
