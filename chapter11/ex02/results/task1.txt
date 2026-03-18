@@ -1,0 +1,7 @@
+
+Status: FAILED!
+Check: 1
+Test: Move the image files from the /resources folder to your rescue/images folder
+Reason: Assertion failed: The rescue/images folder does not exist
+Error : AssertionError - The rescue/images folder does not exist
+Timestamp: 2026-03-18 19:19:18.539933
