@@ -1,0 +1,49 @@
+
+Status: FAILED!
+Check: 1
+Test: Create a minified version of your stylesheet. Name it *styles.min.css*
+Reason: Assertion failed: styles.min.css not found in css directory
+Error : AssertionError - styles.min.css not found in css directory
+Timestamp: 2026-03-18 19:24:54.545306
+
+Status: FAILED!
+Check: 2
+Test: Update the stylesheet link in each HTML file to use the minified CSS file instead of the original
+Reason: AttributeError occurred: 'NoneType' object has no attribute 'get'
+Error : AttributeError - 'NoneType' object has no attribute 'get'
+Timestamp: 2026-03-18 19:24:54.546178
+
+Status: FAILED!
+Check: 3
+Test: Update the stylesheet link in each HTML file to use the minified CSS file instead of the original
+Reason: AttributeError occurred: 'NoneType' object has no attribute 'get'
+Error : AttributeError - 'NoneType' object has no attribute 'get'
+Timestamp: 2026-03-18 19:24:54.546843
+
+Status: FAILED!
+Check: 4
+Test: Update the stylesheet link in each HTML file to use the minified CSS file instead of the original
+Reason: FileNotFoundError occurred: [Errno 2] No such file or directory: './rescue/contact.html'
+Error : FileNotFoundError - [Errno 2] No such file or directory: './rescue/contact.html'
+Timestamp: 2026-03-18 19:24:54.547105
+
+Status: FAILED!
+Check: 5
+Test: Update the stylesheet link in each HTML file to use the minified CSS file instead of the original
+Reason: FileNotFoundError occurred: [Errno 2] No such file or directory: './rescue/faqs.html'
+Error : FileNotFoundError - [Errno 2] No such file or directory: './rescue/faqs.html'
+Timestamp: 2026-03-18 19:24:54.547296
+
+Status: FAILED!
+Check: 6
+Test: Update the stylesheet link in each HTML file to use the minified CSS file instead of the original
+Reason: AttributeError occurred: 'NoneType' object has no attribute 'get'
+Error : AttributeError - 'NoneType' object has no attribute 'get'
+Timestamp: 2026-03-18 19:24:54.548028
+
+Status: FAILED!
+Check: 7
+Test: Update the stylesheet link in each HTML file to use the minified CSS file instead of the original
+Reason: FileNotFoundError occurred: [Errno 2] No such file or directory: './rescue/gallery.html'
+Error : FileNotFoundError - [Errno 2] No such file or directory: './rescue/gallery.html'
+Timestamp: 2026-03-18 19:24:54.548269

@@ -1,0 +1,98 @@
+
+Status: FAILED!
+Check: 1
+Test: `.skip` set the **position** to a value of ***absolute** and **left** to **-999px**
+Reason: NoSuchElementException occurred: Message: no such element: Unable to locate element: {"method":"css selector","selector":".skip"}
+  (Session info: chrome=145.0.7632.159); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Stacktrace:
+#0 0x5564bf23cb6a <unknown>
+#1 0x5564bec4fa32 <unknown>
+#2 0x5564beca4d66 <unknown>
+#3 0x5564beca4fa1 <unknown>
+#4 0x5564becf0144 <unknown>
+#5 0x5564beced369 <unknown>
+#6 0x5564bec96c0f <unknown>
+#7 0x5564bec979d1 <unknown>
+#8 0x5564bf2016b9 <unknown>
+#9 0x5564bf2045c1 <unknown>
+#10 0x5564bf1ede29 <unknown>
+#11 0x5564bf20517e <unknown>
+#12 0x5564bf1d44b0 <unknown>
+#13 0x5564bf229578 <unknown>
+#14 0x5564bf22974b <unknown>
+#15 0x5564bf23b1a3 <unknown>
+#16 0x7f86b5e9caa4 <unknown>
+#17 0x7f86b5f29c6c <unknown>
+
+Error : NoSuchElementException - Message: no such element: Unable to locate element: {"method":"css selector","selector":".skip"}
+  (Session info: chrome=145.0.7632.159); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Stacktrace:
+#0 0x5564bf23cb6a <unknown>
+#1 0x5564bec4fa32 <unknown>
+#2 0x5564beca4d66 <unknown>
+#3 0x5564beca4fa1 <unknown>
+#4 0x5564becf0144 <unknown>
+#5 0x5564beced369 <unknown>
+#6 0x5564bec96c0f <unknown>
+#7 0x5564bec979d1 <unknown>
+#8 0x5564bf2016b9 <unknown>
+#9 0x5564bf2045c1 <unknown>
+#10 0x5564bf1ede29 <unknown>
+#11 0x5564bf20517e <unknown>
+#12 0x5564bf1d44b0 <unknown>
+#13 0x5564bf229578 <unknown>
+#14 0x5564bf22974b <unknown>
+#15 0x5564bf23b1a3 <unknown>
+#16 0x7f86b5e9caa4 <unknown>
+#17 0x7f86b5f29c6c <unknown>
+
+Timestamp: 2026-03-18 19:24:45.300468
+
+Status: FAILED!
+Check: 2
+Test: When in focus the `.skip` class should also add on: **color** `#fff`, **background-color** `#2a1f14`, **text-decoration** set to `none`, **padding** set to `0.5%`, both **top** and **left** to `auto`, **right** to `1px`, and **z-index** set to `1`
+Reason: NoSuchElementException occurred: Message: no such element: Unable to locate element: {"method":"css selector","selector":".skip"}
+  (Session info: chrome=145.0.7632.159); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Stacktrace:
+#0 0x5564bf23cb6a <unknown>
+#1 0x5564bec4fa32 <unknown>
+#2 0x5564beca4d66 <unknown>
+#3 0x5564beca4fa1 <unknown>
+#4 0x5564becf0144 <unknown>
+#5 0x5564beced369 <unknown>
+#6 0x5564bec96c0f <unknown>
+#7 0x5564bec979d1 <unknown>
+#8 0x5564bf2016b9 <unknown>
+#9 0x5564bf2045c1 <unknown>
+#10 0x5564bf1ede29 <unknown>
+#11 0x5564bf20517e <unknown>
+#12 0x5564bf1d44b0 <unknown>
+#13 0x5564bf229578 <unknown>
+#14 0x5564bf22974b <unknown>
+#15 0x5564bf23b1a3 <unknown>
+#16 0x7f86b5e9caa4 <unknown>
+#17 0x7f86b5f29c6c <unknown>
+
+Error : NoSuchElementException - Message: no such element: Unable to locate element: {"method":"css selector","selector":".skip"}
+  (Session info: chrome=145.0.7632.159); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Stacktrace:
+#0 0x5564bf23cb6a <unknown>
+#1 0x5564bec4fa32 <unknown>
+#2 0x5564beca4d66 <unknown>
+#3 0x5564beca4fa1 <unknown>
+#4 0x5564becf0144 <unknown>
+#5 0x5564beced369 <unknown>
+#6 0x5564bec96c0f <unknown>
+#7 0x5564bec979d1 <unknown>
+#8 0x5564bf2016b9 <unknown>
+#9 0x5564bf2045c1 <unknown>
+#10 0x5564bf1ede29 <unknown>
+#11 0x5564bf20517e <unknown>
+#12 0x5564bf1d44b0 <unknown>
+#13 0x5564bf229578 <unknown>
+#14 0x5564bf22974b <unknown>
+#15 0x5564bf23b1a3 <unknown>
+#16 0x7f86b5e9caa4 <unknown>
+#17 0x7f86b5f29c6c <unknown>
+
+Timestamp: 2026-03-18 19:24:46.341390

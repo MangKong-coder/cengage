@@ -1,0 +1,42 @@
+
+Status: FAILED!
+Check: 1
+Test: Copy the updated `footer` element and paste it over the existing `footer` element within the *about.html* file.
+Reason: Assertion failed: No footer element found in index.html
+Error : AssertionError - No footer element found in index.html
+Timestamp: 2026-03-18 19:24:39.943152
+
+Status: FAILED!
+Check: 2
+Test: Copy the updated `footer` element and paste it over the existing `footer` element within the *partnership.html* file.
+Reason: Assertion failed: No footer element found in index.html
+Error : AssertionError - No footer element found in index.html
+Timestamp: 2026-03-18 19:24:39.943844
+
+Status: FAILED!
+Check: 3
+Test: Copy the updated `footer` element and paste it over the existing `footer` element within the *gallery.html* file.
+Reason: FileNotFoundError occurred: [Errno 2] No such file or directory: 'rescue/gallery.html'
+Error : FileNotFoundError - [Errno 2] No such file or directory: 'rescue/gallery.html'
+Timestamp: 2026-03-18 19:24:39.944352
+
+Status: FAILED!
+Check: 4
+Test: Copy the updated `footer` element and paste it over the existing `footer` element within the *faqs.html* file.
+Reason: FileNotFoundError occurred: [Errno 2] No such file or directory: 'rescue/faqs.html'
+Error : FileNotFoundError - [Errno 2] No such file or directory: 'rescue/faqs.html'
+Timestamp: 2026-03-18 19:24:39.944720
+
+Status: FAILED!
+Check: 5
+Test: Copy the updated `footer` element and paste it over the existing `footer` element within the *contact.html* file.
+Reason: FileNotFoundError occurred: [Errno 2] No such file or directory: 'rescue/contact.html'
+Error : FileNotFoundError - [Errno 2] No such file or directory: 'rescue/contact.html'
+Timestamp: 2026-03-18 19:24:39.945052
+
+Status: FAILED!
+Check: 6
+Test: Copy the updated `footer` element and paste it over the existing `footer` element within the *template.html* file.
+Reason: FileNotFoundError occurred: [Errno 2] No such file or directory: 'rescue/template.html'
+Error : FileNotFoundError - [Errno 2] No such file or directory: 'rescue/template.html'
+Timestamp: 2026-03-18 19:24:39.945392

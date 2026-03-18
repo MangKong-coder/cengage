@@ -1,0 +1,49 @@
+
+Status: FAILED!
+Check: 1
+Test: Add an id attribute with a value of content to the starting main tag on every HTML file within the rescue folder
+Reason: AttributeError occurred: 'NoneType' object has no attribute 'get'
+Error : AttributeError - 'NoneType' object has no attribute 'get'
+Timestamp: 2026-03-18 19:24:42.444054
+
+Status: FAILED!
+Check: 2
+Test: Add an id attribute with a value of content to the starting main tag on every HTML file within the rescue folder
+Reason: AttributeError occurred: 'NoneType' object has no attribute 'get'
+Error : AttributeError - 'NoneType' object has no attribute 'get'
+Timestamp: 2026-03-18 19:24:42.444610
+
+Status: FAILED!
+Check: 3
+Test: Add an id attribute with a value of content to the starting main tag on every HTML file within the rescue folder
+Reason: FileNotFoundError occurred: [Errno 2] No such file or directory: './rescue/contact.html'
+Error : FileNotFoundError - [Errno 2] No such file or directory: './rescue/contact.html'
+Timestamp: 2026-03-18 19:24:42.444812
+
+Status: FAILED!
+Check: 4
+Test: Add an id attribute with a value of content to the starting main tag on every HTML file within the rescue folder
+Reason: FileNotFoundError occurred: [Errno 2] No such file or directory: './rescue/faqs.html'
+Error : FileNotFoundError - [Errno 2] No such file or directory: './rescue/faqs.html'
+Timestamp: 2026-03-18 19:24:42.444953
+
+Status: FAILED!
+Check: 5
+Test: Add an id attribute with a value of content to the starting main tag on every HTML file within the rescue folder
+Reason: AttributeError occurred: 'NoneType' object has no attribute 'get'
+Error : AttributeError - 'NoneType' object has no attribute 'get'
+Timestamp: 2026-03-18 19:24:42.445281
+
+Status: FAILED!
+Check: 6
+Test: Add an id attribute with a value of content to the starting main tag on every HTML file within the rescue folder
+Reason: FileNotFoundError occurred: [Errno 2] No such file or directory: './rescue/template.html'
+Error : FileNotFoundError - [Errno 2] No such file or directory: './rescue/template.html'
+Timestamp: 2026-03-18 19:24:42.445592
+
+Status: FAILED!
+Check: 7
+Test: Add an id attribute with a value of content to the starting main tag on every HTML file within the rescue folder
+Reason: FileNotFoundError occurred: [Errno 2] No such file or directory: './rescue/gallery.html'
+Error : FileNotFoundError - [Errno 2] No such file or directory: './rescue/gallery.html'
+Timestamp: 2026-03-18 19:24:42.445730

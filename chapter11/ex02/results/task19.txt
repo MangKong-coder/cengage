@@ -1,0 +1,49 @@
+
+Status: FAILED!
+Check: 1
+Test: Add the Skip to Content Link to the starting body element on every HTML file within the rescue folder
+Reason: AttributeError occurred: 'NoneType' object has no attribute 'find'
+Error : AttributeError - 'NoneType' object has no attribute 'find'
+Timestamp: 2026-03-18 19:24:41.212973
+
+Status: FAILED!
+Check: 2
+Test: Add the Skip to Content Link to the starting body element on every HTML file within the rescue folder
+Reason: AttributeError occurred: 'NoneType' object has no attribute 'find'
+Error : AttributeError - 'NoneType' object has no attribute 'find'
+Timestamp: 2026-03-18 19:24:41.213507
+
+Status: FAILED!
+Check: 3
+Test: Add the Skip to Content Link to the starting body element on every HTML file within the rescue folder
+Reason: FileNotFoundError occurred: [Errno 2] No such file or directory: './rescue/contact.html'
+Error : FileNotFoundError - [Errno 2] No such file or directory: './rescue/contact.html'
+Timestamp: 2026-03-18 19:24:41.213731
+
+Status: FAILED!
+Check: 4
+Test: Add the Skip to Content Link to the starting body element on every HTML file within the rescue folder
+Reason: FileNotFoundError occurred: [Errno 2] No such file or directory: './rescue/faqs.html'
+Error : FileNotFoundError - [Errno 2] No such file or directory: './rescue/faqs.html'
+Timestamp: 2026-03-18 19:24:41.213875
+
+Status: FAILED!
+Check: 5
+Test: Add the Skip to Content Link to the starting body element on every HTML file within the rescue folder
+Reason: AttributeError occurred: 'NoneType' object has no attribute 'find'
+Error : AttributeError - 'NoneType' object has no attribute 'find'
+Timestamp: 2026-03-18 19:24:41.214201
+
+Status: FAILED!
+Check: 6
+Test: Add the Skip to Content Link to the starting body element on every HTML file within the rescue folder
+Reason: FileNotFoundError occurred: [Errno 2] No such file or directory: './rescue/template.html'
+Error : FileNotFoundError - [Errno 2] No such file or directory: './rescue/template.html'
+Timestamp: 2026-03-18 19:24:41.214494
+
+Status: FAILED!
+Check: 7
+Test: Add the Skip to Content Link to the starting body element on every HTML file within the rescue folder
+Reason: FileNotFoundError occurred: [Errno 2] No such file or directory: './rescue/gallery.html'
+Error : FileNotFoundError - [Errno 2] No such file or directory: './rescue/gallery.html'
+Timestamp: 2026-03-18 19:24:41.214645

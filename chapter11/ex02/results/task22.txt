@@ -1,0 +1,98 @@
+
+Status: FAILED!
+Check: 1
+Test: create a new style rule  for images within the `social` class that sets the `display` to an **inline block**
+Reason: NoSuchElementException occurred: Message: no such element: Unable to locate element: {"method":"css selector","selector":".social"}
+  (Session info: chrome=145.0.7632.159); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Stacktrace:
+#0 0x5598e9834b6a <unknown>
+#1 0x5598e9247a32 <unknown>
+#2 0x5598e929cd66 <unknown>
+#3 0x5598e929cfa1 <unknown>
+#4 0x5598e92e8144 <unknown>
+#5 0x5598e92e5369 <unknown>
+#6 0x5598e928ec0f <unknown>
+#7 0x5598e928f9d1 <unknown>
+#8 0x5598e97f96b9 <unknown>
+#9 0x5598e97fc5c1 <unknown>
+#10 0x5598e97e5e29 <unknown>
+#11 0x5598e97fd17e <unknown>
+#12 0x5598e97cc4b0 <unknown>
+#13 0x5598e9821578 <unknown>
+#14 0x5598e982174b <unknown>
+#15 0x5598e98331a3 <unknown>
+#16 0x7fa28469caa4 <unknown>
+#17 0x7fa284729c6c <unknown>
+
+Error : NoSuchElementException - Message: no such element: Unable to locate element: {"method":"css selector","selector":".social"}
+  (Session info: chrome=145.0.7632.159); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Stacktrace:
+#0 0x5598e9834b6a <unknown>
+#1 0x5598e9247a32 <unknown>
+#2 0x5598e929cd66 <unknown>
+#3 0x5598e929cfa1 <unknown>
+#4 0x5598e92e8144 <unknown>
+#5 0x5598e92e5369 <unknown>
+#6 0x5598e928ec0f <unknown>
+#7 0x5598e928f9d1 <unknown>
+#8 0x5598e97f96b9 <unknown>
+#9 0x5598e97fc5c1 <unknown>
+#10 0x5598e97e5e29 <unknown>
+#11 0x5598e97fd17e <unknown>
+#12 0x5598e97cc4b0 <unknown>
+#13 0x5598e9821578 <unknown>
+#14 0x5598e982174b <unknown>
+#15 0x5598e98331a3 <unknown>
+#16 0x7fa28469caa4 <unknown>
+#17 0x7fa284729c6c <unknown>
+
+Timestamp: 2026-03-18 19:24:48.626012
+
+Status: FAILED!
+Check: 2
+Test: create a new style rule  for images within the `social` class that sets the `padding` to  **4%**
+Reason: NoSuchElementException occurred: Message: no such element: Unable to locate element: {"method":"css selector","selector":".social"}
+  (Session info: chrome=145.0.7632.159); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Stacktrace:
+#0 0x5598e9834b6a <unknown>
+#1 0x5598e9247a32 <unknown>
+#2 0x5598e929cd66 <unknown>
+#3 0x5598e929cfa1 <unknown>
+#4 0x5598e92e8144 <unknown>
+#5 0x5598e92e5369 <unknown>
+#6 0x5598e928ec0f <unknown>
+#7 0x5598e928f9d1 <unknown>
+#8 0x5598e97f96b9 <unknown>
+#9 0x5598e97fc5c1 <unknown>
+#10 0x5598e97e5e29 <unknown>
+#11 0x5598e97fd17e <unknown>
+#12 0x5598e97cc4b0 <unknown>
+#13 0x5598e9821578 <unknown>
+#14 0x5598e982174b <unknown>
+#15 0x5598e98331a3 <unknown>
+#16 0x7fa28469caa4 <unknown>
+#17 0x7fa284729c6c <unknown>
+
+Error : NoSuchElementException - Message: no such element: Unable to locate element: {"method":"css selector","selector":".social"}
+  (Session info: chrome=145.0.7632.159); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Stacktrace:
+#0 0x5598e9834b6a <unknown>
+#1 0x5598e9247a32 <unknown>
+#2 0x5598e929cd66 <unknown>
+#3 0x5598e929cfa1 <unknown>
+#4 0x5598e92e8144 <unknown>
+#5 0x5598e92e5369 <unknown>
+#6 0x5598e928ec0f <unknown>
+#7 0x5598e928f9d1 <unknown>
+#8 0x5598e97f96b9 <unknown>
+#9 0x5598e97fc5c1 <unknown>
+#10 0x5598e97e5e29 <unknown>
+#11 0x5598e97fd17e <unknown>
+#12 0x5598e97cc4b0 <unknown>
+#13 0x5598e9821578 <unknown>
+#14 0x5598e982174b <unknown>
+#15 0x5598e98331a3 <unknown>
+#16 0x7fa28469caa4 <unknown>
+#17 0x7fa284729c6c <unknown>
+
+Timestamp: 2026-03-18 19:24:49.669434
