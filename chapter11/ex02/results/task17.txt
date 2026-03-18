@@ -2,20 +2,19 @@
 Status: FAILED!
 Check: 1
 Test: Below the Facebook logo, add another image element and use the **twitter-logo.png** file as the `src` attribute.
-Reason: AttributeError occurred: 'NoneType' object has no attribute 'find'
-Error : AttributeError - 'NoneType' object has no attribute 'find'
-Timestamp: 2026-03-18 19:24:38.718073
+Reason: Assertion failed: Second image element in social div contains src attribute value of twitter-logo.png instead of images/twitter-logo.png
+Error : AssertionError - Second image element in social div contains src attribute value of twitter-logo.png instead of images/twitter-logo.png
+Timestamp: 2026-03-18 19:35:56.601891
 
-Status: FAILED!
+Status: PASSED!
 Check: 2
 Test: Below the Facebook logo, add another image element and use the **Twitter logo** for the `alt` attribute.
-Reason: AttributeError occurred: 'NoneType' object has no attribute 'find'
-Error : AttributeError - 'NoneType' object has no attribute 'find'
-Timestamp: 2026-03-18 19:24:38.718652
+Reason: None
+Timestamp: 2026-03-18 19:35:56.602767
 
 Status: FAILED!
 Check: 3
 Test: In the new `social` `div`, add an image element and link it to **https://www.facebook.com**.
-Reason: AttributeError occurred: 'NoneType' object has no attribute 'find'
-Error : AttributeError - 'NoneType' object has no attribute 'find'
-Timestamp: 2026-03-18 19:24:38.719052
+Reason: Assertion failed: No image element found in social div with src attribute value of images/twitter-logo.png
+Error : AssertionError - No image element found in social div with src attribute value of images/twitter-logo.png
+Timestamp: 2026-03-18 19:35:56.603356

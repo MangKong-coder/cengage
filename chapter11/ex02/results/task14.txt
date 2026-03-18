@@ -2,20 +2,20 @@
 Status: FAILED!
 Check: 1
 Test: Wrap the two paragraph elements within a div element that specifies a class attribute value of 'copyright'. Indent the two paragraph elements within the div.
-Reason: AttributeError occurred: 'NoneType' object has no attribute 'find'
-Error : AttributeError - 'NoneType' object has no attribute 'find'
-Timestamp: 2026-03-18 19:24:35.055045
+Reason: Assertion failed: Expected 2 paragraph elements within the div. Found 0
+Error : AssertionError - Expected 2 paragraph elements within the div. Found 0
+Timestamp: 2026-03-18 19:35:53.228603
 
 Status: FAILED!
 Check: 2
 Test: First paragraph contains the text: "© Copyright 2021. All Rights Reserved."
-Reason: AttributeError occurred: 'NoneType' object has no attribute 'find'
-Error : AttributeError - 'NoneType' object has no attribute 'find'
-Timestamp: 2026-03-18 19:24:35.055594
+Reason: Assertion failed: Expected 2 paragraph elements within the div. Found 0
+Error : AssertionError - Expected 2 paragraph elements within the div. Found 0
+Timestamp: 2026-03-18 19:35:53.229533
 
 Status: FAILED!
 Check: 3
 Test: Second paragraph contains the text: "contact@wildrescues.net" within an anchor element
-Reason: AttributeError occurred: 'NoneType' object has no attribute 'find'
-Error : AttributeError - 'NoneType' object has no attribute 'find'
-Timestamp: 2026-03-18 19:24:35.055992
+Reason: Assertion failed: Expected 2 paragraph elements within the div. Found 0
+Error : AssertionError - Expected 2 paragraph elements within the div. Found 0
+Timestamp: 2026-03-18 19:35:53.230178

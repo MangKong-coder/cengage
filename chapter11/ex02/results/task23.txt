@@ -2,146 +2,20 @@
 Status: FAILED!
 Check: 1
 Test: add a new style rule for the `footer` that sets the `overflow` to **auto**. 
-Reason: NoSuchElementException occurred: Message: no such element: Unable to locate element: {"method":"tag name","selector":"footer"}
-  (Session info: chrome=145.0.7632.159); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
-Stacktrace:
-#0 0x55d9ad36fb6a <unknown>
-#1 0x55d9acd82a32 <unknown>
-#2 0x55d9acdd7d66 <unknown>
-#3 0x55d9acdd7fa1 <unknown>
-#4 0x55d9ace23144 <unknown>
-#5 0x55d9ace20369 <unknown>
-#6 0x55d9acdc9c0f <unknown>
-#7 0x55d9acdca9d1 <unknown>
-#8 0x55d9ad3346b9 <unknown>
-#9 0x55d9ad3375c1 <unknown>
-#10 0x55d9ad320e29 <unknown>
-#11 0x55d9ad33817e <unknown>
-#12 0x55d9ad3074b0 <unknown>
-#13 0x55d9ad35c578 <unknown>
-#14 0x55d9ad35c74b <unknown>
-#15 0x55d9ad36e1a3 <unknown>
-#16 0x7f730a89caa4 <unknown>
-#17 0x7f730a929c6c <unknown>
-
-Error : NoSuchElementException - Message: no such element: Unable to locate element: {"method":"tag name","selector":"footer"}
-  (Session info: chrome=145.0.7632.159); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
-Stacktrace:
-#0 0x55d9ad36fb6a <unknown>
-#1 0x55d9acd82a32 <unknown>
-#2 0x55d9acdd7d66 <unknown>
-#3 0x55d9acdd7fa1 <unknown>
-#4 0x55d9ace23144 <unknown>
-#5 0x55d9ace20369 <unknown>
-#6 0x55d9acdc9c0f <unknown>
-#7 0x55d9acdca9d1 <unknown>
-#8 0x55d9ad3346b9 <unknown>
-#9 0x55d9ad3375c1 <unknown>
-#10 0x55d9ad320e29 <unknown>
-#11 0x55d9ad33817e <unknown>
-#12 0x55d9ad3074b0 <unknown>
-#13 0x55d9ad35c578 <unknown>
-#14 0x55d9ad35c74b <unknown>
-#15 0x55d9ad36e1a3 <unknown>
-#16 0x7f730a89caa4 <unknown>
-#17 0x7f730a929c6c <unknown>
-
-Timestamp: 2026-03-18 19:24:51.891259
+Reason: Assertion failed: overflow not set to auto
+Error : AssertionError - overflow not set to auto
+Timestamp: 2026-03-18 19:36:03.963768
 
 Status: FAILED!
 Check: 2
 Test: Add a new style rule for the `copyright` class that specifies a left float and a `width` of **65%**.
-Reason: NoSuchElementException occurred: Message: no such element: Unable to locate element: {"method":"css selector","selector":".copyright"}
-  (Session info: chrome=145.0.7632.159); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
-Stacktrace:
-#0 0x55d9ad36fb6a <unknown>
-#1 0x55d9acd82a32 <unknown>
-#2 0x55d9acdd7d66 <unknown>
-#3 0x55d9acdd7fa1 <unknown>
-#4 0x55d9ace23144 <unknown>
-#5 0x55d9ace20369 <unknown>
-#6 0x55d9acdc9c0f <unknown>
-#7 0x55d9acdca9d1 <unknown>
-#8 0x55d9ad3346b9 <unknown>
-#9 0x55d9ad3375c1 <unknown>
-#10 0x55d9ad320e29 <unknown>
-#11 0x55d9ad33817e <unknown>
-#12 0x55d9ad3074b0 <unknown>
-#13 0x55d9ad35c578 <unknown>
-#14 0x55d9ad35c74b <unknown>
-#15 0x55d9ad36e1a3 <unknown>
-#16 0x7f730a89caa4 <unknown>
-#17 0x7f730a929c6c <unknown>
-
-Error : NoSuchElementException - Message: no such element: Unable to locate element: {"method":"css selector","selector":".copyright"}
-  (Session info: chrome=145.0.7632.159); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
-Stacktrace:
-#0 0x55d9ad36fb6a <unknown>
-#1 0x55d9acd82a32 <unknown>
-#2 0x55d9acdd7d66 <unknown>
-#3 0x55d9acdd7fa1 <unknown>
-#4 0x55d9ace23144 <unknown>
-#5 0x55d9ace20369 <unknown>
-#6 0x55d9acdc9c0f <unknown>
-#7 0x55d9acdca9d1 <unknown>
-#8 0x55d9ad3346b9 <unknown>
-#9 0x55d9ad3375c1 <unknown>
-#10 0x55d9ad320e29 <unknown>
-#11 0x55d9ad33817e <unknown>
-#12 0x55d9ad3074b0 <unknown>
-#13 0x55d9ad35c578 <unknown>
-#14 0x55d9ad35c74b <unknown>
-#15 0x55d9ad36e1a3 <unknown>
-#16 0x7f730a89caa4 <unknown>
-#17 0x7f730a929c6c <unknown>
-
-Timestamp: 2026-03-18 19:24:52.970384
+Reason: Assertion failed: float not set to left
+Error : AssertionError - float not set to left
+Timestamp: 2026-03-18 19:36:04.013480
 
 Status: FAILED!
 Check: 3
 Test: Add a new style rule for the `social` class that specifies a right float and a `width` of **25%**
-Reason: NoSuchElementException occurred: Message: no such element: Unable to locate element: {"method":"css selector","selector":".social"}
-  (Session info: chrome=145.0.7632.159); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
-Stacktrace:
-#0 0x55d9ad36fb6a <unknown>
-#1 0x55d9acd82a32 <unknown>
-#2 0x55d9acdd7d66 <unknown>
-#3 0x55d9acdd7fa1 <unknown>
-#4 0x55d9ace23144 <unknown>
-#5 0x55d9ace20369 <unknown>
-#6 0x55d9acdc9c0f <unknown>
-#7 0x55d9acdca9d1 <unknown>
-#8 0x55d9ad3346b9 <unknown>
-#9 0x55d9ad3375c1 <unknown>
-#10 0x55d9ad320e29 <unknown>
-#11 0x55d9ad33817e <unknown>
-#12 0x55d9ad3074b0 <unknown>
-#13 0x55d9ad35c578 <unknown>
-#14 0x55d9ad35c74b <unknown>
-#15 0x55d9ad36e1a3 <unknown>
-#16 0x7f730a89caa4 <unknown>
-#17 0x7f730a929c6c <unknown>
-
-Error : NoSuchElementException - Message: no such element: Unable to locate element: {"method":"css selector","selector":".social"}
-  (Session info: chrome=145.0.7632.159); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
-Stacktrace:
-#0 0x55d9ad36fb6a <unknown>
-#1 0x55d9acd82a32 <unknown>
-#2 0x55d9acdd7d66 <unknown>
-#3 0x55d9acdd7fa1 <unknown>
-#4 0x55d9ace23144 <unknown>
-#5 0x55d9ace20369 <unknown>
-#6 0x55d9acdc9c0f <unknown>
-#7 0x55d9acdca9d1 <unknown>
-#8 0x55d9ad3346b9 <unknown>
-#9 0x55d9ad3375c1 <unknown>
-#10 0x55d9ad320e29 <unknown>
-#11 0x55d9ad33817e <unknown>
-#12 0x55d9ad3074b0 <unknown>
-#13 0x55d9ad35c578 <unknown>
-#14 0x55d9ad35c74b <unknown>
-#15 0x55d9ad36e1a3 <unknown>
-#16 0x7f730a89caa4 <unknown>
-#17 0x7f730a929c6c <unknown>
-
-Timestamp: 2026-03-18 19:24:54.054749
+Reason: Assertion failed: float not set to right
+Error : AssertionError - float not set to right
+Timestamp: 2026-03-18 19:36:04.058762

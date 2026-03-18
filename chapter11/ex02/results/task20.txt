@@ -1,48 +1,43 @@
 
-Status: FAILED!
+Status: PASSED!
 Check: 1
 Test: Add an id attribute with a value of content to the starting main tag on every HTML file within the rescue folder
-Reason: AttributeError occurred: 'NoneType' object has no attribute 'get'
-Error : AttributeError - 'NoneType' object has no attribute 'get'
-Timestamp: 2026-03-18 19:31:58.608039
+Reason: None
+Timestamp: 2026-03-18 19:35:59.979592
 
 Status: PASSED!
 Check: 2
 Test: Add an id attribute with a value of content to the starting main tag on every HTML file within the rescue folder
 Reason: None
-Timestamp: 2026-03-18 19:31:58.608989
+Timestamp: 2026-03-18 19:35:59.980213
 
-Status: FAILED!
+Status: PASSED!
 Check: 3
 Test: Add an id attribute with a value of content to the starting main tag on every HTML file within the rescue folder
-Reason: AttributeError occurred: 'NoneType' object has no attribute 'get'
-Error : AttributeError - 'NoneType' object has no attribute 'get'
-Timestamp: 2026-03-18 19:31:58.609517
+Reason: None
+Timestamp: 2026-03-18 19:35:59.980869
 
-Status: FAILED!
+Status: PASSED!
 Check: 4
 Test: Add an id attribute with a value of content to the starting main tag on every HTML file within the rescue folder
-Reason: AttributeError occurred: 'NoneType' object has no attribute 'get'
-Error : AttributeError - 'NoneType' object has no attribute 'get'
-Timestamp: 2026-03-18 19:31:58.610134
+Reason: None
+Timestamp: 2026-03-18 19:35:59.981376
 
-Status: FAILED!
+Status: PASSED!
 Check: 5
 Test: Add an id attribute with a value of content to the starting main tag on every HTML file within the rescue folder
-Reason: AttributeError occurred: 'NoneType' object has no attribute 'get'
-Error : AttributeError - 'NoneType' object has no attribute 'get'
-Timestamp: 2026-03-18 19:31:58.610727
+Reason: None
+Timestamp: 2026-03-18 19:35:59.981904
 
 Status: FAILED!
 Check: 6
 Test: Add an id attribute with a value of content to the starting main tag on every HTML file within the rescue folder
 Reason: FileNotFoundError occurred: [Errno 2] No such file or directory: './rescue/template.html'
 Error : FileNotFoundError - [Errno 2] No such file or directory: './rescue/template.html'
-Timestamp: 2026-03-18 19:31:58.610882
+Timestamp: 2026-03-18 19:35:59.981998
 
-Status: FAILED!
+Status: PASSED!
 Check: 7
 Test: Add an id attribute with a value of content to the starting main tag on every HTML file within the rescue folder
-Reason: AttributeError occurred: 'NoneType' object has no attribute 'get'
-Error : AttributeError - 'NoneType' object has no attribute 'get'
-Timestamp: 2026-03-18 19:31:58.611395
+Reason: None
+Timestamp: 2026-03-18 19:35:59.982612
