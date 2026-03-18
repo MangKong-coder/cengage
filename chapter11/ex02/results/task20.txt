@@ -3,41 +3,40 @@ Status: PASSED!
 Check: 1
 Test: Add an id attribute with a value of content to the starting main tag on every HTML file within the rescue folder
 Reason: None
-Timestamp: 2026-03-18 19:35:59.979592
+Timestamp: 2026-03-18 19:49:26.920643
 
 Status: PASSED!
 Check: 2
 Test: Add an id attribute with a value of content to the starting main tag on every HTML file within the rescue folder
 Reason: None
-Timestamp: 2026-03-18 19:35:59.980213
+Timestamp: 2026-03-18 19:49:26.921551
 
 Status: PASSED!
 Check: 3
 Test: Add an id attribute with a value of content to the starting main tag on every HTML file within the rescue folder
 Reason: None
-Timestamp: 2026-03-18 19:35:59.980869
+Timestamp: 2026-03-18 19:49:26.922251
 
 Status: PASSED!
 Check: 4
 Test: Add an id attribute with a value of content to the starting main tag on every HTML file within the rescue folder
 Reason: None
-Timestamp: 2026-03-18 19:35:59.981376
+Timestamp: 2026-03-18 19:49:26.922911
 
 Status: PASSED!
 Check: 5
 Test: Add an id attribute with a value of content to the starting main tag on every HTML file within the rescue folder
 Reason: None
-Timestamp: 2026-03-18 19:35:59.981904
+Timestamp: 2026-03-18 19:49:26.923586
 
-Status: FAILED!
+Status: PASSED!
 Check: 6
 Test: Add an id attribute with a value of content to the starting main tag on every HTML file within the rescue folder
-Reason: FileNotFoundError occurred: [Errno 2] No such file or directory: './rescue/template.html'
-Error : FileNotFoundError - [Errno 2] No such file or directory: './rescue/template.html'
-Timestamp: 2026-03-18 19:35:59.981998
+Reason: None
+Timestamp: 2026-03-18 19:49:26.924255
 
 Status: PASSED!
 Check: 7
 Test: Add an id attribute with a value of content to the starting main tag on every HTML file within the rescue folder
 Reason: None
-Timestamp: 2026-03-18 19:35:59.982612
+Timestamp: 2026-03-18 19:49:26.925017
