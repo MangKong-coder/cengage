@@ -4,11 +4,11 @@ Check: 1
 Test: `.skip` set the **position** to a value of ***absolute** and **left** to **-999px**
 Reason: Assertion failed: position not set to absolute
 Error : AssertionError - position not set to absolute
-Timestamp: 2026-03-18 19:49:11.385588
+Timestamp: 2026-03-18 19:54:28.488196
 
 Status: FAILED!
 Check: 2
 Test: When in focus the `.skip` class should also add on: **color** `#fff`, **background-color** `#2a1f14`, **text-decoration** set to `none`, **padding** set to `0.5%`, both **top** and **left** to `auto`, **right** to `1px`, and **z-index** set to `1`
 Reason: Assertion failed: color not set to #fff
 Error : AssertionError - color not set to #fff
-Timestamp: 2026-03-18 19:49:11.523989
+Timestamp: 2026-03-18 19:54:28.560882
