@@ -1,20 +1,19 @@
 
-Status: FAILED!
+Status: PASSED!
 Check: 1
 Test: In the new `social` `div`, add an image element and use the **facebook-logo.png**   file as the  `src` attribute.
-Reason: Assertion failed: No image element found in social div with src attribute value of images/facebook-logo.png
-Error : AssertionError - No image element found in social div with src attribute value of images/facebook-logo.png
-Timestamp: 2026-03-18 19:37:29.653265
+Reason: None
+Timestamp: 2026-03-18 19:42:39.618491
 
 Status: PASSED!
 Check: 2
 Test: In the new `social` `div`, add an image element and use the **Facebook logo** for the `alt` attribute.
 Reason: None
-Timestamp: 2026-03-18 19:37:29.654714
+Timestamp: 2026-03-18 19:42:39.619327
 
 Status: FAILED!
 Check: 3
 Test: In the new `social` `div`, add an image element and link it to **https://www.facebook.com**.
-Reason: Assertion failed: No image element found in social div with src attribute value of images/facebook-logo.png
-Error : AssertionError - No image element found in social div with src attribute value of images/facebook-logo.png
-Timestamp: 2026-03-18 19:37:29.655697
+Reason: Assertion failed: Image element is not set to open in a new tab
+Error : AssertionError - Image element is not set to open in a new tab
+Timestamp: 2026-03-18 19:42:39.619968
